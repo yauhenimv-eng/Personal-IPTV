@@ -1,20 +1,20 @@
-Channels: 3385
-Checks: 1270
-Verified: 841
-Alternatives selected: 71
-Inconclusive: 359
+Channels: 3382
+Checks: 1303
+Verified: 759
+Alternatives selected: 58
+Inconclusive: 441
 Note: checks from GitHub may differ from TV playback due to geoblocking.
 Free-TV new channels: 681
 Free-TV streams: 964
 unknown country skipped: 1027
-History checked channels: 3385
-History verified channels: 2371
-History inconclusive channels: 1014
+History checked channels: 3382
+History verified channels: 2224
+History inconclusive channels: 1158
 Never checked channels: 0
 Coverage percent: 100.0
-Verified among checked percent: 70.0
+Verified among checked percent: 65.8
 History statuses represent last GitHub check, not guaranteed TV playback.
 EPG sources available: 11
-EPG matched channel IDs: 336
-EPG programme entries: 68796
+EPG matched channel IDs: 334
+EPG programme entries: 67373
 EPG coverage percent: 9.9
